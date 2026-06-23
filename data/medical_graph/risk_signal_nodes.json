@@ -1,0 +1,614 @@
+{
+  "abdominal_emergency_signal": {
+    "immediate_action": "same_day_abdominal_eval",
+    "label": "abdominal emergency signal risk signal",
+    "linked_expressions": [
+      "right_lower_abdominal_pain",
+      "worsening_abdominal_pain",
+      "jaundice_or_dark_urine"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "abdominal emergency signal"
+    ]
+  },
+  "acute_chest_pain_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "acute chest pain signal risk signal",
+    "linked_expressions": [
+      "chest_pain_pressure",
+      "radiating_chest_pain"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "acute chest pain signal"
+    ]
+  },
+  "acute_glaucoma_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "acute glaucoma signal risk signal",
+    "linked_expressions": [
+      "acute_eye_pain_red_halos"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "acute glaucoma signal"
+    ]
+  },
+  "acute_limb_ischemia_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "acute limb ischemia signal risk signal",
+    "linked_expressions": [
+      "acute_limb_ischemia_signs"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "acute limb ischemia signal"
+    ]
+  },
+  "acute_pancreatitis_signal": {
+    "immediate_action": "pancreatitis_same_day_eval",
+    "label": "acute pancreatitis signal risk signal",
+    "linked_expressions": [
+      "severe_upper_abdominal_pain_radiating_back"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "acute pancreatitis signal"
+    ]
+  },
+  "allergic_airway_signal": {
+    "immediate_action": "emergency_for_allergic_airway",
+    "label": "allergic airway signal risk signal",
+    "linked_expressions": [
+      "airway_allergy"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "allergic airway signal"
+    ]
+  },
+  "anaphylaxis_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "anaphylaxis signal risk signal",
+    "linked_expressions": [
+      "throat_tongue_swelling"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "anaphylaxis signal"
+    ]
+  },
+  "aortic_dissection_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "aortic dissection signal risk signal",
+    "linked_expressions": [
+      "tearing_chest_back_pain"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "aortic dissection signal"
+    ]
+  },
+  "bowel_obstruction_signal": {
+    "immediate_action": "same_day_abdominal_eval",
+    "label": "bowel obstruction signal risk signal",
+    "linked_expressions": [
+      "acute_abdominal_distension_vomiting"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "bowel obstruction signal"
+    ]
+  },
+  "co_poisoning_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "co poisoning signal risk signal",
+    "linked_expressions": [
+      "co_exposure_headache_confusion"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "co poisoning signal"
+    ]
+  },
+  "dehydration_signal": {
+    "immediate_action": "urgent_care_for_dehydration_or_blood",
+    "label": "dehydration signal risk signal",
+    "linked_expressions": [
+      "dehydration"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "dehydration signal"
+    ]
+  },
+  "dental_abscess_swelling_signal": {
+    "immediate_action": "dental_clinic_eval",
+    "label": "dental abscess swelling signal risk signal",
+    "linked_expressions": [
+      "gum_or_face_swelling_dental"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "dental abscess swelling signal"
+    ]
+  },
+  "dental_deep_infection_signal": {
+    "immediate_action": "dental_clinic_eval",
+    "label": "dental deep infection signal risk signal",
+    "linked_expressions": [
+      "trismus_or_swallowing_difficulty_dental"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "dental deep infection signal"
+    ]
+  },
+  "diabetic_ketoacidosis_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "diabetic ketoacidosis signal risk signal",
+    "linked_expressions": [
+      "fruity_breath_or_deep_fast_breathing"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "diabetic ketoacidosis signal"
+    ]
+  },
+  "diverticulitis_signal": {
+    "immediate_action": "diverticulitis_same_day_eval",
+    "label": "diverticulitis signal risk signal",
+    "linked_expressions": [
+      "diverticulitis_fever_tenderness"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "diverticulitis signal"
+    ]
+  },
+  "dvt_pe_progression_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "dvt pe progression signal risk signal",
+    "linked_expressions": [],
+    "risk_level": "emergency",
+    "terms": [
+      "dvt pe progression signal"
+    ]
+  },
+  "ectopic_pregnancy_emergency_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "ectopic pregnancy emergency signal risk signal",
+    "linked_expressions": [
+      "early_pregnancy_bleeding_pain"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "ectopic pregnancy emergency signal"
+    ]
+  },
+  "eye_or_newborn_herpes_signal": {
+    "immediate_action": "herpes_antiviral_eval",
+    "label": "eye or newborn herpes signal risk signal",
+    "linked_expressions": [
+      "eye_herpes_or_newborn_risk"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "eye or newborn herpes signal"
+    ]
+  },
+  "eye_shingles_signal": {
+    "immediate_action": "shingles_early_antiviral_eval",
+    "label": "eye shingles signal risk signal",
+    "linked_expressions": [
+      "eye_or_face_shingles"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "eye shingles signal"
+    ]
+  },
+  "eye_urgent_signal": {
+    "immediate_action": "eye_clinic_eval",
+    "label": "eye urgent signal risk signal",
+    "linked_expressions": [
+      "eye_pain_photophobia_vision_loss"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "eye urgent signal"
+    ]
+  },
+  "fracture_or_severe_sprain_signal": {
+    "immediate_action": "injury_same_day_eval",
+    "label": "fracture or severe sprain signal risk signal",
+    "linked_expressions": [
+      "unable_to_bear_weight",
+      "deformity_after_injury"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "fracture or severe sprain signal"
+    ]
+  },
+  "gi_bleeding_signal": {
+    "immediate_action": "same_day_abdominal_eval",
+    "label": "gi bleeding signal risk signal",
+    "linked_expressions": [
+      "bloody_stool_or_black_stool"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "gi bleeding signal"
+    ]
+  },
+  "headache_neuro_redflag_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "headache neuro redflag signal risk signal",
+    "linked_expressions": [
+      "sudden_severe_headache",
+      "unilateral_weakness",
+      "speech_difficulty",
+      "vision_disturbance"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "headache neuro redflag signal"
+    ]
+  },
+  "heatstroke_neurologic_signal": {
+    "immediate_action": "emergency_heatstroke_care",
+    "label": "heatstroke neurologic signal risk signal",
+    "linked_expressions": [
+      "confusion_or_fainting",
+      "seizure",
+      "fainting"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "heatstroke neurologic signal"
+    ]
+  },
+  "hypertensive_emergency_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "hypertensive emergency signal risk signal",
+    "linked_expressions": [
+      "hypertensive_emergency_symptoms"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "hypertensive emergency signal"
+    ]
+  },
+  "liver_failure_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "liver failure signal risk signal",
+    "linked_expressions": [
+      "liver_failure_confusion_bleeding"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "liver failure signal"
+    ]
+  },
+  "major_bleeding_signal": {
+    "immediate_action": "same_day_care",
+    "label": "major bleeding signal risk signal",
+    "linked_expressions": [
+      "easy_bleeding_bruising"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "major bleeding signal"
+    ]
+  },
+  "meningitis_signal": {
+    "immediate_action": "meningitis_emergency_eval",
+    "label": "meningitis signal risk signal",
+    "linked_expressions": [
+      "fever_headache_neck_stiffness",
+      "photophobia_with_fever_headache",
+      "meningitis_confusion_rash_seizure"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "meningitis signal"
+    ]
+  },
+  "opioid_overdose_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "opioid overdose signal risk signal",
+    "linked_expressions": [
+      "opioid_slow_breath_pinpoint_unconscious"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "opioid overdose signal"
+    ]
+  },
+  "pid_or_pelvic_infection_signal": {
+    "immediate_action": "pid_same_day_gyn_eval",
+    "label": "pid or pelvic infection signal risk signal",
+    "linked_expressions": [
+      "cervical_or_purulent_discharge"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "pid or pelvic infection signal"
+    ]
+  },
+  "prolonged_or_recurrent_seizure_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "prolonged or recurrent seizure signal risk signal",
+    "linked_expressions": [],
+    "risk_level": "emergency",
+    "terms": [
+      "prolonged or recurrent seizure signal"
+    ]
+  },
+  "pulmonary_embolism_signal": {
+    "immediate_action": "pe_emergency_eval",
+    "label": "pulmonary embolism signal risk signal",
+    "linked_expressions": [
+      "sudden_unexplained_breathlessness",
+      "pleuritic_chest_pain_or_cough_blood"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "pulmonary embolism signal"
+    ]
+  },
+  "rabies_exposure_signal": {
+    "immediate_action": "same_day_care",
+    "label": "rabies exposure signal risk signal",
+    "linked_expressions": [
+      "rabies_exposure_bite_hydrophobia"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "rabies exposure signal"
+    ]
+  },
+  "retinal_detachment_signal": {
+    "immediate_action": "same_day_eye_care",
+    "label": "retinal detachment signal risk signal",
+    "linked_expressions": [
+      "floaters_flashes_curtain_vision"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "retinal detachment signal"
+    ]
+  },
+  "self_harm_depression_signal": {
+    "immediate_action": "emergency_for_self_harm",
+    "label": "self harm depression signal risk signal",
+    "linked_expressions": [
+      "self_harm_ideation"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "self harm depression signal"
+    ]
+  },
+  "self_harm_signal": {
+    "immediate_action": "emergency_for_self_harm",
+    "label": "self harm signal risk signal",
+    "linked_expressions": [
+      "self_harm_ideation"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "self harm signal"
+    ]
+  },
+  "sepsis_emergency_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "sepsis emergency signal risk signal",
+    "linked_expressions": [
+      "sepsis_organ_dysfunction"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "sepsis emergency signal"
+    ]
+  },
+  "serious_burn_signal": {
+    "immediate_action": "burn_first_aid_or_urgent_eval",
+    "label": "serious burn signal risk signal",
+    "linked_expressions": [
+      "large_deep_sensitive_burn"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "serious burn signal"
+    ]
+  },
+  "severe_asthma_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "severe asthma signal risk signal",
+    "linked_expressions": [
+      "cyanosis_or_drowsiness",
+      "confusion_or_fainting"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "severe asthma signal"
+    ]
+  },
+  "severe_breathing_or_chest_symptoms": {
+    "immediate_action": "call_emergency_services",
+    "label": "severe breathing or chest symptoms risk signal",
+    "linked_expressions": [
+      "cold_sweat_or_radiation",
+      "chest_pain_pressure",
+      "breathlessness",
+      "wheezing"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "severe breathing or chest symptoms",
+      "severe shortness of breath",
+      "severe chest pain",
+      "trouble breathing with chest pain"
+    ]
+  },
+  "severe_hfmd_signal": {
+    "immediate_action": "same_day_respiratory_eval",
+    "label": "severe hfmd signal risk signal",
+    "linked_expressions": [
+      "dehydration",
+      "seizure"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "severe hfmd signal"
+    ]
+  },
+  "severe_hypoglycemia_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "severe hypoglycemia signal risk signal",
+    "linked_expressions": [
+      "hypoglycemia_confusion_seizure"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "severe hypoglycemia signal"
+    ]
+  },
+  "severe_respiratory_infection_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "severe respiratory infection signal risk signal",
+    "linked_expressions": [],
+    "risk_level": "emergency",
+    "terms": [
+      "severe respiratory infection signal"
+    ]
+  },
+  "skin_secondary_infection_signal": {
+    "immediate_action": "skin_infection_clinic_eval",
+    "label": "skin secondary infection signal risk signal",
+    "linked_expressions": [
+      "skin_oozing_crusting"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "skin secondary infection signal"
+    ]
+  },
+  "spine_neuro_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "spine neuro signal risk signal",
+    "linked_expressions": [
+      "bowel_bladder_loss"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "spine neuro signal"
+    ]
+  },
+  "spreading_impetigo_signal": {
+    "immediate_action": "impetigo_skin_infection_eval",
+    "label": "spreading impetigo signal risk signal",
+    "linked_expressions": [
+      "rapid_spreading_superficial_skin_sores"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "spreading impetigo signal"
+    ]
+  },
+  "spreading_skin_infection_signal": {
+    "immediate_action": "skin_infection_clinic_eval",
+    "label": "spreading skin infection signal risk signal",
+    "linked_expressions": [
+      "skin_spreading_swelling"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "spreading skin infection signal"
+    ]
+  },
+  "stroke_focal_neuro_signal": {
+    "immediate_action": "call_emergency_services",
+    "label": "stroke focal neuro signal risk signal",
+    "linked_expressions": [
+      "unilateral_weakness",
+      "speech_difficulty",
+      "vision_disturbance",
+      "balance_loss"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "stroke focal neuro signal"
+    ]
+  },
+  "stroke_like_symptoms": {
+    "immediate_action": "call_emergency_services",
+    "label": "stroke like symptoms risk signal",
+    "linked_expressions": [
+      "confusion_or_fainting",
+      "fainting"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "stroke like symptoms"
+    ]
+  },
+  "testicular_torsion_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "testicular torsion signal risk signal",
+    "linked_expressions": [
+      "acute_scrotal_or_testicular_pain"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "testicular torsion signal"
+    ]
+  },
+  "tetanus_signal": {
+    "immediate_action": "go_to_emergency_department",
+    "label": "tetanus signal risk signal",
+    "linked_expressions": [
+      "tetanus_lockjaw_spasms_wound"
+    ],
+    "risk_level": "emergency",
+    "terms": [
+      "tetanus signal"
+    ]
+  },
+  "uncontrolled_bleeding_signal": {
+    "immediate_action": "urgent_wound_care",
+    "label": "uncontrolled bleeding signal risk signal",
+    "linked_expressions": [
+      "uncontrolled_bleeding"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "uncontrolled bleeding signal"
+    ]
+  },
+  "urinary_upper_tract_signal": {
+    "immediate_action": "urinary_clinic_eval",
+    "label": "urinary upper tract signal risk signal",
+    "linked_expressions": [
+      "flank_or_back_pain"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "urinary upper tract signal"
+    ]
+  },
+  "vertigo_neuro_redflag_signal": {
+    "immediate_action": "ent_clinic_followup",
+    "label": "vertigo neuro redflag signal risk signal",
+    "linked_expressions": [
+      "hearing_loss_with_vertigo"
+    ],
+    "risk_level": "urgent",
+    "terms": [
+      "vertigo neuro redflag signal"
+    ]
+  }
+}

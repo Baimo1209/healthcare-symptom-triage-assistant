@@ -1,0 +1,1203 @@
+{
+  "features": {
+    "allergic_airway_red_flags": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no difficulty breathing",
+          "no throat tightness",
+          "no lip swelling",
+          "no"
+        ],
+        "strong_positive": [
+          "difficulty breathing",
+          "throat tightness",
+          "lip swelling",
+          "tongue swelling"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "a little tight",
+          "throat discomfort"
+        ]
+      },
+      "diagnostic_weight": 1.0,
+      "prior_positive": 0.08,
+      "question_intent": "Check for severe allergic reaction signs",
+      "question_slots": [
+        "difficulty breathing",
+        "throat tightness",
+        "lip or tongue swelling"
+      ],
+      "risk_effect": {
+        "emergency": 1.05,
+        "routine": -0.38,
+        "self_care": -0.55,
+        "urgent": 0.35
+      },
+      "terms": [
+        "difficulty breathing",
+        "throat tightness",
+        "lip or tongue swelling",
+        "allergic airway red flags"
+      ]
+    },
+    "bloody_stool_or_severe_pain": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no bloody stool",
+          "no black stool",
+          "not severe",
+          "no"
+        ],
+        "strong_positive": [
+          "bloody stool",
+          "black stool",
+          "severe abdominal pain",
+          "very painful"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "a little blood",
+          "quite painful"
+        ]
+      },
+      "diagnostic_weight": 0.88,
+      "prior_positive": 0.12,
+      "question_intent": "Check for gastrointestinal bleeding or severe abdominal pain",
+      "question_slots": [
+        "bloody stool",
+        "black stool",
+        "severe abdominal pain"
+      ],
+      "risk_effect": {
+        "emergency": 0.25,
+        "routine": -0.25,
+        "self_care": -0.45,
+        "urgent": 0.75
+      },
+      "terms": [
+        "bloody stool",
+        "black stool",
+        "severe abdominal pain",
+        "bloody stool or severe pain"
+      ]
+    },
+    "cardiopulmonary_red_flags": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no chest pain",
+          "no difficulty breathing",
+          "no shortness of breath",
+          "no"
+        ],
+        "strong_positive": [
+          "chest pain",
+          "difficulty breathing",
+          "shortness of breath",
+          "cold sweats"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "a little short of breath",
+          "chest tightness"
+        ]
+      },
+      "diagnostic_weight": 1.0,
+      "prior_positive": 0.1,
+      "question_intent": "Check for heart or lung red flags",
+      "question_slots": [
+        "chest pain",
+        "shortness of breath",
+        "difficulty breathing",
+        "cold sweats"
+      ],
+      "risk_effect": {
+        "emergency": 1.05,
+        "routine": -0.4,
+        "self_care": -0.55,
+        "urgent": 0.4
+      },
+      "terms": [
+        "chest pain",
+        "shortness of breath",
+        "difficulty breathing",
+        "cold sweats",
+        "cardiopulmonary red flags"
+      ]
+    },
+    "deep_or_neurovascular_wound": {
+      "answer_patterns": {
+        "strong_negative": [
+          "not deep",
+          "not numb",
+          "no movement limitation",
+          "no"
+        ],
+        "strong_positive": [
+          "deep",
+          "gaping",
+          "numb",
+          "cannot move"
+        ],
+        "weak_negative": [
+          "not deep",
+          "can move"
+        ],
+        "weak_positive": [
+          "a little deep",
+          "a little numb"
+        ]
+      },
+      "diagnostic_weight": 0.9,
+      "prior_positive": 0.2,
+      "question_intent": "Check wound depth and neurovascular risk",
+      "question_slots": [
+        "deep wound",
+        "gaping wound",
+        "numbness",
+        "movement limitation"
+      ],
+      "risk_effect": {
+        "emergency": 0.12,
+        "routine": -0.18,
+        "self_care": -0.45,
+        "urgent": 0.72
+      },
+      "terms": [
+        "deep wound",
+        "gaping wound",
+        "numbness",
+        "movement limitation",
+        "deep or neurovascular wound"
+      ]
+    },
+    "dehydration": {
+      "answer_patterns": {
+        "strong_negative": [
+          "can drink",
+          "normal urine",
+          "no"
+        ],
+        "strong_positive": [
+          "unable to keep fluids down",
+          "very little urine",
+          "no urine",
+          "vomit after drinking"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "not drinking much",
+          "slightly reduced urine",
+          "small sips"
+        ]
+      },
+      "diagnostic_weight": 0.9,
+      "prior_positive": 0.22,
+      "question_intent": "Check for dehydration risk",
+      "question_slots": [
+        "trouble keeping fluids down",
+        "much less urine than usual"
+      ],
+      "risk_effect": {
+        "emergency": 0.18,
+        "routine": -0.25,
+        "self_care": -0.5,
+        "urgent": 0.8
+      },
+      "terms": [
+        "unable to keep fluids down",
+        "clearly reduced urine output",
+        "much less urine than usual",
+        "dehydration"
+      ]
+    },
+    "dehydration_or_heat": {
+      "answer_patterns": {
+        "strong_negative": [
+          "normal urine",
+          "drinking normally",
+          "no"
+        ],
+        "strong_positive": [
+          "very little urine",
+          "no urine",
+          "unable to drink",
+          "after heat exposure"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "not drinking much",
+          "a little dry mouth",
+          "slightly reduced urine"
+        ]
+      },
+      "diagnostic_weight": 0.85,
+      "prior_positive": 0.22,
+      "question_intent": "Check for dehydration or heat-exposure risk",
+      "question_slots": [
+        "heat exposure",
+        "low fluid intake",
+        "clearly reduced urine output"
+      ],
+      "risk_effect": {
+        "emergency": 0.15,
+        "routine": -0.2,
+        "self_care": -0.45,
+        "urgent": 0.7
+      },
+      "terms": [
+        "heat exposure",
+        "low fluid intake",
+        "clearly reduced urine output",
+        "dehydration or heat"
+      ]
+    },
+    "diet_or_medication_change": {
+      "answer_patterns": {
+        "strong_negative": [
+          "normal diet",
+          "no medication",
+          "no"
+        ],
+        "strong_positive": [
+          "dieting",
+          "little dairy",
+          "diuretic",
+          "new medication"
+        ],
+        "weak_negative": [
+          "not much change"
+        ],
+        "weak_positive": [
+          "eating less",
+          "occasionally"
+        ]
+      },
+      "diagnostic_weight": 0.55,
+      "prior_positive": 0.3,
+      "question_intent": "Check nutrition intake or medication changes",
+      "question_slots": [
+        "diet change",
+        "dairy intake",
+        "current medications"
+      ],
+      "risk_effect": {
+        "emergency": -0.02,
+        "routine": 0.34,
+        "self_care": -0.05,
+        "urgent": 0.1
+      },
+      "terms": [
+        "diet change",
+        "dairy intake",
+        "current medications",
+        "diet or medication change"
+      ]
+    },
+    "functional_impairment": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no impact",
+          "normal activity"
+        ],
+        "strong_positive": [
+          "cannot stand",
+          "cannot walk",
+          "cannot work"
+        ],
+        "weak_negative": [
+          "can still work",
+          "can still walk"
+        ],
+        "weak_positive": [
+          "a little affected",
+          "uncomfortable walking"
+        ]
+      },
+      "diagnostic_weight": 0.75,
+      "prior_positive": 0.16,
+      "question_intent": "Check whether symptoms affect basic activity",
+      "question_slots": [
+        "standing",
+        "walking",
+        "daily activity"
+      ],
+      "risk_effect": {
+        "emergency": 0.18,
+        "routine": -0.12,
+        "self_care": -0.35,
+        "urgent": 0.55
+      },
+      "terms": [
+        "standing",
+        "walking",
+        "daily activity",
+        "functional impairment"
+      ]
+    },
+    "high_fever_duration": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no high fever",
+          "below 39",
+          "not over three days"
+        ],
+        "strong_positive": [
+          "39 c",
+          "40 c",
+          "three days",
+          "high fever",
+          "fever not coming down"
+        ],
+        "weak_negative": [
+          "low fever",
+          "one day"
+        ],
+        "weak_positive": [
+          "38 c",
+          "two or three days"
+        ]
+      },
+      "diagnostic_weight": 0.78,
+      "prior_positive": 0.18,
+      "question_intent": "Check fever height and duration",
+      "question_slots": [
+        "above 39 C",
+        "lasting more than three days"
+      ],
+      "risk_effect": {
+        "emergency": 0.08,
+        "routine": -0.12,
+        "self_care": -0.4,
+        "urgent": 0.65
+      },
+      "terms": [
+        "above 39 C",
+        "lasting more than three days",
+        "high fever duration"
+      ]
+    },
+    "infection_systemic": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no fever",
+          "no chills",
+          "no"
+        ],
+        "strong_positive": [
+          "fever",
+          "chills",
+          "getting worse"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "mild fever",
+          "slightly worse"
+        ]
+      },
+      "diagnostic_weight": 0.68,
+      "prior_positive": 0.3,
+      "question_intent": "Check for infection or systemic symptoms",
+      "question_slots": [
+        "fever",
+        "chills",
+        "continued worsening"
+      ],
+      "risk_effect": {
+        "emergency": 0.04,
+        "routine": 0.08,
+        "self_care": -0.32,
+        "urgent": 0.42
+      },
+      "terms": [
+        "fever",
+        "chills",
+        "continued worsening",
+        "infection systemic"
+      ]
+    },
+    "neurologic_red_flags": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no",
+          "none",
+          "no one-sided weakness",
+          "no slurred speech",
+          "no confusion"
+        ],
+        "strong_positive": [
+          "one-sided weakness",
+          "slurred speech",
+          "confusion",
+          "fainted"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "slight weakness",
+          "not sure"
+        ]
+      },
+      "diagnostic_weight": 1.0,
+      "prior_positive": 0.12,
+      "question_intent": "Check for neurologic red flags",
+      "question_slots": [
+        "one-sided weakness",
+        "slurred speech",
+        "confusion"
+      ],
+      "risk_effect": {
+        "emergency": 1.1,
+        "routine": -0.45,
+        "self_care": -0.55,
+        "urgent": 0.35
+      },
+      "terms": [
+        "one-sided weakness",
+        "slurred speech",
+        "confusion",
+        "neurologic red flags"
+      ]
+    },
+    "respiratory_red_flags": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no chest pain",
+          "no difficulty breathing",
+          "no shortness of breath",
+          "no"
+        ],
+        "strong_positive": [
+          "chest pain",
+          "difficulty breathing",
+          "shortness of breath"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "a little short of breath"
+        ]
+      },
+      "diagnostic_weight": 0.9,
+      "prior_positive": 0.14,
+      "question_intent": "Check whether respiratory symptoms include chest pain or breathing difficulty",
+      "question_slots": [
+        "chest pain",
+        "shortness of breath",
+        "difficulty breathing"
+      ],
+      "risk_effect": {
+        "emergency": 0.8,
+        "routine": -0.28,
+        "self_care": -0.45,
+        "urgent": 0.45
+      },
+      "terms": [
+        "chest pain",
+        "shortness of breath",
+        "difficulty breathing",
+        "respiratory red flags"
+      ]
+    },
+    "self_harm_or_severe_mood": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no suicidal thoughts",
+          "no self-harm thoughts",
+          "no"
+        ],
+        "strong_positive": [
+          "suicidal",
+          "self-harm",
+          "don't want to live"
+        ],
+        "weak_negative": [
+          "a little anxious"
+        ],
+        "weak_positive": [
+          "very anxious",
+          "very low mood"
+        ]
+      },
+      "diagnostic_weight": 1.0,
+      "prior_positive": 0.08,
+      "question_intent": "Check for self-harm thoughts or severe mood symptoms",
+      "question_slots": [
+        "self-harm thoughts",
+        "suicidal thoughts",
+        "severe anxiety"
+      ],
+      "risk_effect": {
+        "emergency": 0.85,
+        "routine": -0.25,
+        "self_care": -0.45,
+        "urgent": 0.35
+      },
+      "terms": [
+        "self-harm thoughts",
+        "suicidal thoughts",
+        "severe anxiety",
+        "self harm or severe mood"
+      ]
+    },
+    "skin_infection_spreading": {
+      "answer_patterns": {
+        "strong_negative": [
+          "not spreading",
+          "no fever",
+          "no"
+        ],
+        "strong_positive": [
+          "redness spreading",
+          "swelling spreading",
+          "fever",
+          "very painful",
+          "pus"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "a little spreading",
+          "a little painful"
+        ]
+      },
+      "diagnostic_weight": 0.72,
+      "prior_positive": 0.18,
+      "question_intent": "Check whether the local skin reaction is spreading or infected",
+      "question_slots": [
+        "rapidly spreading redness or swelling",
+        "fever",
+        "significant pain"
+      ],
+      "risk_effect": {
+        "emergency": 0.02,
+        "routine": 0.05,
+        "self_care": -0.35,
+        "urgent": 0.45
+      },
+      "terms": [
+        "rapidly spreading redness or swelling",
+        "fever",
+        "significant pain",
+        "skin infection spreading"
+      ]
+    },
+    "sleep_function_impairment": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no impact",
+          "normal during the day"
+        ],
+        "strong_positive": [
+          "cannot work",
+          "severely affects",
+          "very tired during the day"
+        ],
+        "weak_negative": [
+          "can still work",
+          "not much impact"
+        ],
+        "weak_positive": [
+          "poor focus",
+          "a little affected",
+          "sleepy during the day"
+        ]
+      },
+      "diagnostic_weight": 0.55,
+      "prior_positive": 0.35,
+      "question_intent": "Check how insomnia affects daytime function",
+      "question_slots": [
+        "daytime focus",
+        "work or study",
+        "daily function"
+      ],
+      "risk_effect": {
+        "emergency": -0.03,
+        "routine": 0.34,
+        "self_care": -0.08,
+        "urgent": 0.08
+      },
+      "terms": [
+        "daytime focus",
+        "work or study",
+        "daily function",
+        "sleep function impairment"
+      ]
+    },
+    "stimulant_or_medication_trigger": {
+      "answer_patterns": {
+        "strong_negative": [
+          "no coffee",
+          "no new medication",
+          "no"
+        ],
+        "strong_positive": [
+          "coffee",
+          "alcohol",
+          "screen use",
+          "new medication"
+        ],
+        "weak_negative": [
+          "not much"
+        ],
+        "weak_positive": [
+          "occasionally",
+          "sometimes"
+        ]
+      },
+      "diagnostic_weight": 0.45,
+      "prior_positive": 0.35,
+      "question_intent": "Check for modifiable sleep triggers",
+      "question_slots": [
+        "coffee",
+        "alcohol",
+        "screen use",
+        "new medication"
+      ],
+      "risk_effect": {
+        "emergency": -0.05,
+        "routine": 0.22,
+        "self_care": 0.08,
+        "urgent": -0.03
+      },
+      "terms": [
+        "coffee",
+        "alcohol",
+        "screen use",
+        "new medication",
+        "stimulant or medication trigger"
+      ]
+    },
+    "symptom_worsening": {
+      "answer_patterns": {
+        "strong_negative": [
+          "not worsening",
+          "improving"
+        ],
+        "strong_positive": [
+          "getting worse",
+          "worsening",
+          "more than a week"
+        ],
+        "weak_negative": [
+          "about the same"
+        ],
+        "weak_positive": [
+          "slightly worse"
+        ]
+      },
+      "diagnostic_weight": 0.58,
+      "prior_positive": 0.2,
+      "question_intent": "Check whether symptoms are worsening",
+      "question_slots": [
+        "continued worsening",
+        "more than one week"
+      ],
+      "risk_effect": {
+        "emergency": 0.02,
+        "routine": 0.05,
+        "self_care": -0.28,
+        "urgent": 0.35
+      },
+      "terms": [
+        "continued worsening",
+        "more than one week",
+        "symptom worsening"
+      ]
+    },
+    "uncontrolled_bleeding": {
+      "answer_patterns": {
+        "strong_negative": [
+          "stopped",
+          "not continuing"
+        ],
+        "strong_positive": [
+          "will not stop",
+          "keeps bleeding",
+          "bleeds when pressure is released"
+        ],
+        "weak_negative": [
+          "almost stopped"
+        ],
+        "weak_positive": [
+          "still oozing",
+          "a little bleeding"
+        ]
+      },
+      "diagnostic_weight": 1.0,
+      "prior_positive": 0.24,
+      "question_intent": "Check whether bleeding is uncontrolled",
+      "question_slots": [
+        "still bleeding after direct pressure"
+      ],
+      "risk_effect": {
+        "emergency": 0.35,
+        "routine": -0.32,
+        "self_care": -0.5,
+        "urgent": 0.75
+      },
+      "terms": [
+        "still bleeding after direct pressure",
+        "uncontrolled bleeding"
+      ]
+    },
+    "unilateral_neuro_symptoms": {
+      "answer_patterns": {
+        "strong_negative": [
+          "not one-sided",
+          "no",
+          "none"
+        ],
+        "strong_positive": [
+          "one-sided",
+          "sudden numbness",
+          "slurred speech"
+        ],
+        "weak_negative": [
+          "not obvious"
+        ],
+        "weak_positive": [
+          "maybe one-sided",
+          "not sure"
+        ]
+      },
+      "diagnostic_weight": 0.95,
+      "prior_positive": 0.1,
+      "question_intent": "Check whether symptoms are sudden and one-sided",
+      "question_slots": [
+        "one-sided numbness",
+        "one-sided weakness",
+        "slurred speech"
+      ],
+      "risk_effect": {
+        "emergency": 0.95,
+        "routine": -0.35,
+        "self_care": -0.45,
+        "urgent": 0.3
+      },
+      "terms": [
+        "one-sided numbness",
+        "one-sided weakness",
+        "slurred speech",
+        "unilateral neuro symptoms"
+      ]
+    }
+  },
+  "relations": [
+    {
+      "source": "cardiopulmonary_red_flags",
+      "suppression": 0.7,
+      "target": "respiratory_red_flags",
+      "type": "similar"
+    },
+    {
+      "source": "neurologic_red_flags",
+      "suppression": 0.8,
+      "target": "unilateral_neuro_symptoms",
+      "type": "similar"
+    },
+    {
+      "source": "dehydration",
+      "suppression": 0.6,
+      "target": "dehydration_or_heat",
+      "type": "similar"
+    },
+    {
+      "source": "allergic_airway_red_flags",
+      "suppression": 0.45,
+      "target": "respiratory_red_flags",
+      "type": "similar"
+    }
+  ],
+  "symptoms": {
+    "bleeding_wound": {
+      "aliases": [
+        "bleeding",
+        "wound",
+        "cut",
+        "blood",
+        "won't stop bleeding",
+        "bleeding wound"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.06,
+        "routine": 0.34,
+        "self_care": 0.12,
+        "urgent": 0.48
+      },
+      "candidate_features": [
+        "uncontrolled_bleeding",
+        "deep_or_neurovascular_wound"
+      ],
+      "diagnostic_weight": 0.85,
+      "severity_modifier": {
+        "feature_boosts": {
+          "deep_or_neurovascular_wound": 0.28,
+          "uncontrolled_bleeding": 0.34
+        },
+        "strong_confidence": 1.0,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.5,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "chest_breathing": {
+      "aliases": [
+        "chest tightness",
+        "chest pressure",
+        "chest pain",
+        "shortness of breath",
+        "can't breathe",
+        "trouble breathing",
+        "chest breathing"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.46,
+        "routine": 0.14,
+        "self_care": 0.04,
+        "urgent": 0.36
+      },
+      "candidate_features": [
+        "cardiopulmonary_red_flags",
+        "neurologic_red_flags",
+        "symptom_worsening"
+      ],
+      "diagnostic_weight": 1.0,
+      "severity_modifier": {
+        "feature_boosts": {
+          "cardiopulmonary_red_flags": 0.45
+        },
+        "strong_confidence": 1.0,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.65,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "cramps_numbness": {
+      "aliases": [
+        "cramp",
+        "cramps",
+        "leg cramps",
+        "numb",
+        "numbness",
+        "tingling",
+        "low calcium",
+        "cramps numbness"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.03,
+        "routine": 0.6,
+        "self_care": 0.19,
+        "urgent": 0.18
+      },
+      "candidate_features": [
+        "unilateral_neuro_symptoms",
+        "diet_or_medication_change",
+        "functional_impairment"
+      ],
+      "diagnostic_weight": 0.55,
+      "severity_modifier": {
+        "feature_boosts": {
+          "functional_impairment": 0.22,
+          "unilateral_neuro_symptoms": 0.26
+        },
+        "strong_confidence": 0.93,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.45,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "dizziness": {
+      "aliases": [
+        "dizzy",
+        "dizziness",
+        "lightheaded",
+        "vertigo"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.06,
+        "routine": 0.48,
+        "self_care": 0.22,
+        "urgent": 0.24
+      },
+      "candidate_features": [
+        "neurologic_red_flags",
+        "cardiopulmonary_red_flags",
+        "dehydration_or_heat"
+      ],
+      "diagnostic_weight": 0.65,
+      "severity_modifier": {
+        "feature_boosts": {
+          "cardiopulmonary_red_flags": 0.18,
+          "neurologic_red_flags": 0.28
+        },
+        "strong_confidence": 0.95,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.45,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "fatigue": {
+      "aliases": [
+        "fatigued",
+        "fatigue",
+        "tired",
+        "weak",
+        "low energy"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.03,
+        "routine": 0.55,
+        "self_care": 0.26,
+        "urgent": 0.16
+      },
+      "candidate_features": [
+        "infection_systemic"
+      ],
+      "diagnostic_weight": 0.45,
+      "severity_modifier": {
+        "feature_boosts": {
+          "infection_systemic": 0.18
+        },
+        "strong_confidence": 0.9,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.42,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "fever_cough": {
+      "aliases": [
+        "fever",
+        "cough",
+        "sore throat",
+        "runny nose",
+        "low fever",
+        "fever cough"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.03,
+        "routine": 0.5,
+        "self_care": 0.25,
+        "urgent": 0.22
+      },
+      "candidate_features": [
+        "respiratory_red_flags",
+        "high_fever_duration",
+        "symptom_worsening"
+      ],
+      "diagnostic_weight": 0.6,
+      "severity_modifier": {
+        "feature_boosts": {
+          "high_fever_duration": 0.32,
+          "respiratory_red_flags": 0.2
+        },
+        "strong_confidence": 0.95,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.45,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "insect_bite_skin": {
+      "aliases": [
+        "mosquito bite",
+        "insect bite",
+        "bug bite",
+        "itchy skin",
+        "redness",
+        "swelling",
+        "rash",
+        "itch",
+        "insect bite skin"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.02,
+        "routine": 0.36,
+        "self_care": 0.5,
+        "urgent": 0.12
+      },
+      "candidate_features": [
+        "allergic_airway_red_flags",
+        "skin_infection_spreading"
+      ],
+      "diagnostic_weight": 0.55,
+      "severity_modifier": {
+        "feature_boosts": {
+          "allergic_airway_red_flags": 0.22,
+          "skin_infection_spreading": 0.24
+        },
+        "strong_confidence": 0.88,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.4,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "insomnia": {
+      "aliases": [
+        "insomnia",
+        "can't sleep",
+        "trouble sleeping",
+        "poor sleep"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.02,
+        "routine": 0.62,
+        "self_care": 0.24,
+        "urgent": 0.12
+      },
+      "candidate_features": [
+        "self_harm_or_severe_mood",
+        "stimulant_or_medication_trigger",
+        "sleep_function_impairment"
+      ],
+      "diagnostic_weight": 0.5,
+      "severity_modifier": {
+        "feature_boosts": {
+          "self_harm_or_severe_mood": 0.16,
+          "sleep_function_impairment": 0.28
+        },
+        "strong_confidence": 0.9,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.42,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    },
+    "vomiting_diarrhea": {
+      "aliases": [
+        "vomit",
+        "vomiting",
+        "diarrhea",
+        "nausea",
+        "loose stools",
+        "stomach upset",
+        "vomiting diarrhea"
+      ],
+      "base_risk_vector": {
+        "emergency": 0.03,
+        "routine": 0.44,
+        "self_care": 0.17,
+        "urgent": 0.36
+      },
+      "candidate_features": [
+        "dehydration",
+        "bloody_stool_or_severe_pain",
+        "high_fever_duration"
+      ],
+      "diagnostic_weight": 0.72,
+      "severity_modifier": {
+        "feature_boosts": {
+          "bloody_stool_or_severe_pain": 0.22,
+          "dehydration": 0.3
+        },
+        "strong_confidence": 0.96,
+        "strong_terms": [
+          "severe",
+          "sudden",
+          "worsening",
+          "cannot function"
+        ],
+        "weak_confidence": 0.45,
+        "weak_terms": [
+          "mild",
+          "slight",
+          "occasional",
+          "not severe"
+        ]
+      }
+    }
+  }
+}

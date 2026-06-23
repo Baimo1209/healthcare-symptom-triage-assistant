@@ -1,0 +1,2059 @@
+{
+  "abdomen_bloating": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.68,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to abdomen bloating?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "abdominal bloating",
+      "abdomen swelling",
+      "abdominal discomfort"
+    ],
+    "patterns": [
+      "lower abdominal heaviness",
+      "abdominal heaviness",
+      "belly bloated",
+      "stomach bloated"
+    ],
+    "related_symptoms": [
+      "abdominal pain",
+      "vomiting",
+      "diarrhea",
+      "constipation",
+      "blood in stool"
+    ],
+    "risk_tags": [
+      "gastrointestinal_candidate"
+    ],
+    "sensation_type": "swelling_mass",
+    "target_expressions": [
+      "bloating_gas"
+    ]
+  },
+  "abdominal_pain_plain": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.74,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to abdominal pain plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "abdominal pain"
+    ],
+    "patterns": [
+      "abdominal pain",
+      "stomach pain",
+      "belly pain",
+      "cramping abdominal pain",
+      "stomach discomfort",
+      "abdominal discomfort",
+      "stomach hurts"
+    ],
+    "related_symptoms": [
+      "vomiting",
+      "diarrhea",
+      "blood in stool",
+      "right lower abdomen",
+      "pregnancy"
+    ],
+    "risk_tags": [
+      "urgent_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "abdominal_pain"
+    ]
+  },
+  "airway_allergy_daily": {
+    "body_region": "throat_respiratory",
+    "confidence": 0.9,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to airway allergy daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "airway swelling allergy"
+    ],
+    "patterns": [
+      "airway allergy daily"
+    ],
+    "related_symptoms": [
+      "hives",
+      "fainting"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "airway_allergy",
+    "target_expressions": [
+      "throat_tongue_swelling",
+      "breathlessness"
+    ]
+  },
+  "ankle_sprain_daily": {
+    "body_region": "limb_musculoskeletal",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to ankle sprain daily?"
+    ],
+    "input_scope": "patient_reported_context",
+    "maps_to": [
+      "ankle pain swelling"
+    ],
+    "patterns": [
+      "ankle sprain daily"
+    ],
+    "related_symptoms": [
+      "deformity",
+      "unable to bear weight"
+    ],
+    "risk_tags": [
+      "injury_candidate"
+    ],
+    "sensation_type": "ankle_injury",
+    "target_expressions": [
+      "ankle_pain_swelling"
+    ]
+  },
+  "back_waist_pain": {
+    "body_region": "limb_musculoskeletal",
+    "confidence": 0.72,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to back waist pain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "back pain"
+    ],
+    "patterns": [
+      "back pain",
+      "waist pain",
+      "low back pain",
+      "lower back pain"
+    ],
+    "related_symptoms": [
+      "leg numbness",
+      "weakness",
+      "fever",
+      "urinary symptoms",
+      "trauma"
+    ],
+    "risk_tags": [
+      "musculoskeletal_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "local_low_back_pain"
+    ]
+  },
+  "band_blister_pain_daily": {
+    "body_region": "skin_mucosa",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to band blister pain daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "dermatomal blister rash"
+    ],
+    "patterns": [
+      "band blister pain daily"
+    ],
+    "related_symptoms": [
+      "eye rash",
+      "fever"
+    ],
+    "risk_tags": [
+      "skin_neuro_candidate"
+    ],
+    "sensation_type": "vesicular_rash",
+    "target_expressions": [
+      "dermatomal_band_rash",
+      "unilateral_painful_blister_rash"
+    ]
+  },
+  "black_or_bloody_stool_daily": {
+    "ambiguity_note": "English review note",
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to black or bloody stool daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "bloody or black stool"
+    ],
+    "patterns": [
+      "black or bloody stool daily"
+    ],
+    "related_symptoms": [
+      "abdominal pain",
+      "dizziness",
+      "vomiting blood"
+    ],
+    "risk_tags": [
+      "urgent_red_flag",
+      "gastrointestinal_candidate"
+    ],
+    "sensation_type": "stool_blood",
+    "target_expressions": [
+      "bloody_stool_or_black_stool",
+      "black_tarry_stool"
+    ]
+  },
+  "bloody_urine_daily": {
+    "body_region": "urinary_reproductive",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to bloody urine daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "bloody urine"
+    ],
+    "patterns": [
+      "bloody urine daily"
+    ],
+    "related_symptoms": [
+      "flank pain",
+      "fever",
+      "urinary pain"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "urine_color_change",
+    "target_expressions": [
+      "cloudy_or_bloody_urine"
+    ]
+  },
+  "breast_lump_daily": {
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to breast lump daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "breast lump nipple skin change"
+    ],
+    "patterns": [
+      "breast lump daily"
+    ],
+    "related_symptoms": [
+      "nipple discharge",
+      "skin dimpling"
+    ],
+    "risk_tags": [
+      "urgent_candidate"
+    ],
+    "sensation_type": "breast_lump_change",
+    "target_expressions": [
+      "breast_lump_nipple_skin_change"
+    ]
+  },
+  "breathless_plain": {
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "Can you speak full sentences, and is breathing getting worse?",
+      "Can you describe the onset, severity, and any red flags related to breathless plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "shortness of breath",
+      "breathing difficulty"
+    ],
+    "patterns": [
+      "shortness of breath",
+      "difficulty breathing",
+      "trouble breathing",
+      "breathless",
+      "can't breathe",
+      "cannot breathe",
+      "can't catch breath",
+      "hard to breathe"
+    ],
+    "related_symptoms": [
+      "chest pain",
+      "wheezing",
+      "blue lips",
+      "cough",
+      "asthma"
+    ],
+    "risk_tags": [
+      "respiratory_red_flag_candidate"
+    ],
+    "sensation_type": "breathing_airway",
+    "target_expressions": [
+      "breathlessness"
+    ]
+  },
+  "chest_pain_daily": {
+    "ambiguity_note": "English review note",
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to chest pain daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "chest pain"
+    ],
+    "patterns": [
+      "chest pain daily"
+    ],
+    "related_symptoms": [
+      "breathlessness",
+      "sweating",
+      "left arm pain"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "chest_pain_pressure"
+    ]
+  },
+  "chest_tightness": {
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Any chest pain, shortness of breath, cold sweats, nausea, fainting, or pain radiating to the arm or jaw?",
+      "Can you describe the onset, severity, and any red flags related to chest tightness?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "chest discomfort",
+      "chest pain",
+      "shortness of breath"
+    ],
+    "patterns": [
+      "chest tightness",
+      "chest feels tight",
+      "tight chest",
+      "chest pressure",
+      "trouble breathing",
+      "shortness of breath",
+      "chest tight"
+    ],
+    "related_symptoms": [
+      "sweating",
+      "nausea",
+      "radiating pain",
+      "shortness of breath",
+      "palpitations"
+    ],
+    "risk_tags": [
+      "cardiac_red_flag_candidate",
+      "respiratory_red_flag_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "chest_pain_pressure"
+    ]
+  },
+  "cold_flu_daily": {
+    "body_region": "ear_nose_throat",
+    "confidence": 0.66,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to cold flu daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "upper respiratory symptoms"
+    ],
+    "patterns": [
+      "cold flu daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "breathlessness",
+      "chest pain"
+    ],
+    "risk_tags": [
+      "respiratory_candidate"
+    ],
+    "sensation_type": "respiratory_infection",
+    "target_expressions": [
+      "runny_nose",
+      "sore_throat",
+      "cough"
+    ]
+  },
+  "confusion_fainting_daily": {
+    "body_region": "head_neuro",
+    "confidence": 0.9,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to confusion fainting daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "confusion or fainting"
+    ],
+    "patterns": [
+      "confusion fainting daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "headache",
+      "chest pain",
+      "breathlessness"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "consciousness_change",
+    "target_expressions": [
+      "confusion_or_fainting"
+    ]
+  },
+  "constipation_daily": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to constipation daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "constipation"
+    ],
+    "patterns": [
+      "constipation daily"
+    ],
+    "related_symptoms": [
+      "abdominal pain",
+      "vomiting",
+      "no flatus"
+    ],
+    "risk_tags": [
+      "gastrointestinal_candidate"
+    ],
+    "sensation_type": "constipation",
+    "target_expressions": [
+      "constipation_hard_stool"
+    ]
+  },
+  "cough_daily": {
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to cough daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "cough"
+    ],
+    "patterns": [
+      "cough daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "breathlessness",
+      "chest pain"
+    ],
+    "risk_tags": [
+      "respiratory_candidate"
+    ],
+    "sensation_type": "cough",
+    "target_expressions": [
+      "cough"
+    ]
+  },
+  "dangerous_back_pain_daily": {
+    "ambiguity_note": "“ ”",
+    "body_region": "limb_musculoskeletal",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to dangerous back pain daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "back pain red flag"
+    ],
+    "patterns": [
+      "dangerous back pain daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "urinary retention",
+      "weakness"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "back_pain_red_flag",
+    "target_expressions": [
+      "back_pain_weakness_bowel_bladder",
+      "saddle_numbness",
+      "flank_or_back_pain"
+    ]
+  },
+  "dehydration_daily": {
+    "body_region": "systemic_general",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "Can you keep fluids down, and is urine output clearly reduced?",
+      "Can you describe the onset, severity, and any red flags related to dehydration daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "dehydration"
+    ],
+    "patterns": [
+      "very dry mouth",
+      "dry mouth",
+      "very little urine",
+      "reduced urine",
+      "no urine",
+      "dehydrated",
+      "dehydration",
+      "dehydration daily"
+    ],
+    "related_symptoms": [
+      "vomiting",
+      "diarrhea",
+      "fever",
+      "dizziness"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "fluid_loss",
+    "target_expressions": [
+      "dehydration"
+    ]
+  },
+  "dental_swelling_daily": {
+    "body_region": "mouth_dental",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to dental swelling daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "dental swelling abscess"
+    ],
+    "patterns": [
+      "dental swelling daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "trismus",
+      "swallowing difficulty"
+    ],
+    "risk_tags": [
+      "urgent_candidate"
+    ],
+    "sensation_type": "dental_swelling",
+    "target_expressions": [
+      "gum_or_face_swelling_dental",
+      "facial_swelling_fever_dental_abscess"
+    ]
+  },
+  "diarrhea_plain": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to diarrhea plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "diarrhea"
+    ],
+    "patterns": [
+      "diarrhea",
+      "loose stool",
+      "loose stools",
+      "have diarrhea"
+    ],
+    "related_symptoms": [
+      "vomiting",
+      "abdominal pain",
+      "fever",
+      "blood in stool",
+      "dehydrated"
+    ],
+    "risk_tags": [
+      "gastrointestinal_candidate",
+      "dehydration_candidate"
+    ],
+    "sensation_type": "gastrointestinal_reaction",
+    "target_expressions": [
+      "diarrhea"
+    ]
+  },
+  "dizziness_plain": {
+    "body_region": "head_neuro",
+    "confidence": 0.74,
+    "follow_up_hints": [
+      "Did it start suddenly, or come with one-sided weakness, slurred speech, confusion, or fainting?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "dizziness"
+    ],
+    "patterns": [
+      "dizzy",
+      "dizziness",
+      "lightheaded",
+      "vertigo"
+    ],
+    "related_symptoms": [
+      "faint",
+      "blurred vision",
+      "weakness on one side",
+      "slurred speech",
+      "chest pain"
+    ],
+    "risk_tags": [
+      "neurologic_candidate"
+    ],
+    "sensation_type": "neurologic_function",
+    "target_expressions": [
+      "dizziness"
+    ]
+  },
+  "ear_pain_discharge_daily": {
+    "body_region": "ear_nose_throat",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to ear pain discharge daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "ear pain discharge"
+    ],
+    "patterns": [
+      "ear pain with discharge",
+      "ear discharge",
+      "ear pain",
+      "ear pain discharge daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "hearing loss",
+      "discharge"
+    ],
+    "risk_tags": [
+      "ent_candidate"
+    ],
+    "sensation_type": "ear_pain_discharge",
+    "target_expressions": [
+      "ear_pain",
+      "after_cold_ear_fluid"
+    ]
+  },
+  "ear_pain_plain": {
+    "body_region": "head_neuro",
+    "confidence": 0.74,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to ear pain plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "ear pain"
+    ],
+    "patterns": [
+      "ear pain",
+      "earache"
+    ],
+    "related_symptoms": [
+      "fever",
+      "hearing loss",
+      "dizziness",
+      "ear discharge"
+    ],
+    "risk_tags": [
+      "infection_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "ear_pain"
+    ]
+  },
+  "exercise_muscle_soreness": {
+    "body_region": "limb_musculoskeletal",
+    "confidence": 0.68,
+    "follow_up_hints": [
+      "Any injury, worsening swelling, weakness, dark urine, or inability to walk normally?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "leg pain",
+      "muscle pain"
+    ],
+    "patterns": [
+      "post-exercise leg soreness",
+      "leg soreness after intense exercise",
+      "leg soreness after exercise",
+      "leg pain after exercise",
+      "muscle soreness"
+    ],
+    "related_symptoms": [
+      "swelling",
+      "weakness",
+      "trauma",
+      "dark urine"
+    ],
+    "risk_tags": [
+      "musculoskeletal_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "muscle_ache"
+    ],
+    "display_phrase": "post-exercise leg soreness"
+  },
+  "eye_red_pain_daily": {
+    "body_region": "eye",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to eye red pain daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "eye pain photophobia vision loss"
+    ],
+    "patterns": [
+      "eye red pain daily"
+    ],
+    "related_symptoms": [
+      "headache",
+      "nausea",
+      "vision disturbance"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "eye_red_pain",
+    "target_expressions": [
+      "eye_pain_photophobia_vision_loss"
+    ]
+  },
+  "floaters_curtain_daily": {
+    "body_region": "eye",
+    "confidence": 0.88,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to floaters curtain daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "floaters flashes curtain vision"
+    ],
+    "patterns": [
+      "floaters curtain daily"
+    ],
+    "related_symptoms": [
+      "vision loss",
+      "eye trauma"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "floaters_curtain_vision",
+    "target_expressions": [
+      "floaters_flashes_curtain_vision"
+    ]
+  },
+  "food_spoilage_exposure": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.82,
+    "follow_up_hints": [
+      "When did you eat the suspected food, and when did symptoms start?",
+      "Can you describe the onset, severity, and any red flags related to food spoilage exposure?"
+    ],
+    "input_scope": "patient_reported_context",
+    "maps_to": [
+      "stale food exposure",
+      "foodborne trigger"
+    ],
+    "patterns": [
+      "leftover seafood",
+      "spoiled food",
+      "bad food",
+      "food poisoning",
+      "ate leftover seafood",
+      "stale food exposure",
+      "food spoilage exposure"
+    ],
+    "related_symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "abdominal pain",
+      "dehydration"
+    ],
+    "risk_tags": [
+      "gastrointestinal_candidate"
+    ],
+    "sensation_type": "exposure_trigger",
+    "target_expressions": [
+      "stale_food_exposure"
+    ]
+  },
+  "headache_plain": {
+    "body_region": "head_neuro",
+    "confidence": 0.75,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to headache plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "headache"
+    ],
+    "patterns": [
+      "head hurts",
+      "headache"
+    ],
+    "related_symptoms": [
+      "dizziness",
+      "blurred vision",
+      "slurred speech",
+      "weakness on one side",
+      "fever"
+    ],
+    "risk_tags": [
+      "neurologic_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "headache"
+    ]
+  },
+  "heat_exposure_fever": {
+    "body_region": "systemic_general",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "What is the temperature, and is there confusion, fainting, inability to drink fluids, or reduced urine output?"
+    ],
+    "input_scope": "patient_reported_context",
+    "maps_to": [
+      "fever",
+      "dizziness",
+      "dehydrated"
+    ],
+    "patterns": [
+      "working in the sun",
+      "after working in the sun",
+      "heat exhaustion",
+      "heat stroke",
+      "sun exposure"
+    ],
+    "related_symptoms": [
+      "confusion",
+      "faint",
+      "no urine",
+      "vomiting",
+      "high fever"
+    ],
+    "risk_tags": [
+      "urgent_candidate",
+      "dehydration_candidate"
+    ],
+    "sensation_type": "temperature_infection",
+    "target_expressions": [
+      "heat_exposure",
+      "fever",
+      "dizziness"
+    ]
+  },
+  "heat_sun_daily": {
+    "body_region": "systemic_general",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to heat sun daily?"
+    ],
+    "input_scope": "patient_reported_context",
+    "maps_to": [
+      "heat exposure"
+    ],
+    "patterns": [
+      "heat sun daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "dizziness",
+      "confusion",
+      "dehydration"
+    ],
+    "risk_tags": [
+      "urgent_if_confusion"
+    ],
+    "sensation_type": "heat_exposure",
+    "target_expressions": [
+      "heat_exposure"
+    ]
+  },
+  "heavy_menses_daily": {
+    "body_region": "urinary_reproductive",
+    "confidence": 0.82,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to heavy menses daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "heavy or abnormal vaginal bleeding"
+    ],
+    "patterns": [
+      "heavy menses daily"
+    ],
+    "related_symptoms": [
+      "dizziness",
+      "pregnancy",
+      "postmenopausal bleeding"
+    ],
+    "risk_tags": [
+      "urgent_candidate"
+    ],
+    "sensation_type": "abnormal_bleeding",
+    "target_expressions": [
+      "heavy_menstrual_bleeding",
+      "abnormal_vaginal_bleeding"
+    ]
+  },
+  "high_fever_daily": {
+    "body_region": "systemic_general",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to high fever daily?"
+    ],
+    "input_scope": "home_measurement",
+    "maps_to": [
+      "fever"
+    ],
+    "patterns": [
+      "high fever daily"
+    ],
+    "related_symptoms": [
+      "confusion",
+      "seizure",
+      "rash",
+      "breathlessness"
+    ],
+    "risk_tags": [
+      "urgent_if_persistent"
+    ],
+    "sensation_type": "temperature",
+    "target_expressions": [
+      "fever"
+    ]
+  },
+  "insect_bite_reaction": {
+    "body_region": "skin_soft_tissue",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Any lips or tongue swelling, difficulty breathing, fever, spreading redness and swelling, or severe pain?"
+    ],
+    "input_scope": "patient_reported_context",
+    "maps_to": [
+      "itching",
+      "swelling"
+    ],
+    "patterns": [
+      "mosquito bite",
+      "bug bite",
+      "itchy skin",
+      "itchy swollen skin"
+    ],
+    "related_symptoms": [
+      "fever",
+      "spreading redness",
+      "swelling of lips",
+      "shortness of breath"
+    ],
+    "risk_tags": [
+      "skin_candidate",
+      "allergy_candidate"
+    ],
+    "sensation_type": "itching_rash",
+    "target_expressions": [
+      "insect_bite",
+      "itchy_swelling_skin"
+    ],
+    "display_phrase": "mosquito bite"
+  },
+  "itchy_eyes_plain": {
+    "body_region": "head_neuro",
+    "confidence": 0.74,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to itchy eyes plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "itchy eyes",
+      "eye irritation"
+    ],
+    "patterns": [
+      "itchy eyes",
+      "eye itching",
+      "watery eyes"
+    ],
+    "related_symptoms": [
+      "blurred vision",
+      "eye pain",
+      "red eye",
+      "discharge"
+    ],
+    "risk_tags": [
+      "allergy_candidate"
+    ],
+    "sensation_type": "itching_rash",
+    "target_expressions": [
+      "eye_itching_watery"
+    ]
+  },
+  "joint_red_swollen_daily": {
+    "body_region": "limb_musculoskeletal",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to joint red swollen daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "joint pain swelling"
+    ],
+    "patterns": [
+      "joint red swollen daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "trauma",
+      "rash"
+    ],
+    "risk_tags": [
+      "musculoskeletal_candidate"
+    ],
+    "sensation_type": "joint_pain_swelling",
+    "target_expressions": [
+      "joint_hot_swollen_pain",
+      "chronic_joint_pain_stiffness"
+    ]
+  },
+  "limb_numbness": {
+    "body_region": "limb_musculoskeletal",
+    "confidence": 0.68,
+    "follow_up_hints": [
+      "How long has the tingling been present, and is there weakness, diet restriction, medication use, or diabetes?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "numbness"
+    ],
+    "patterns": [
+      "hand-foot tingling",
+      "hand and foot tingling",
+      "tingling",
+      "numbness",
+      "leg numbness",
+      "numb leg",
+      "numb hand"
+    ],
+    "related_symptoms": [
+      "weakness on one side",
+      "slurred speech",
+      "back pain",
+      "dizziness"
+    ],
+    "risk_tags": [
+      "neurologic_candidate"
+    ],
+    "sensation_type": "neurologic_function",
+    "target_expressions": [
+      "stocking_glove_numb_burning"
+    ]
+  },
+  "long_term_insomnia": {
+    "body_region": "mental_behavioral",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "How long has sleep been poor, and are there mood changes, self-harm thoughts, caffeine, alcohol, or medications involved?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "insomnia",
+      "fatigue"
+    ],
+    "patterns": [
+      "long-term insomnia",
+      "insomnia for one month",
+      "insomnia"
+    ],
+    "related_symptoms": [
+      "anxiety",
+      "depression",
+      "suicidal",
+      "caffeine",
+      "medication"
+    ],
+    "risk_tags": [
+      "mental_health"
+    ],
+    "sensation_type": "general_state",
+    "target_expressions": [
+      "insomnia"
+    ],
+    "display_phrase": "long-term insomnia"
+  },
+  "menstrual_cramps_daily": {
+    "body_region": "urinary_reproductive",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to menstrual cramps daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "menstrual cramps"
+    ],
+    "patterns": [
+      "menstrual cramps daily"
+    ],
+    "related_symptoms": [
+      "heavy bleeding",
+      "pregnancy",
+      "fever"
+    ],
+    "risk_tags": [
+      "gynecologic_candidate"
+    ],
+    "sensation_type": "period_pain",
+    "target_expressions": [
+      "menstrual_lower_abdominal_cramps",
+      "period_related_timing"
+    ]
+  },
+  "mental_low_mood_daily": {
+    "body_region": "mental_behavioral",
+    "confidence": 0.74,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to mental low mood daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "mood symptoms"
+    ],
+    "patterns": [
+      "mental low mood daily"
+    ],
+    "related_symptoms": [
+      "insomnia",
+      "self harm"
+    ],
+    "risk_tags": [
+      "mental_health_red_flag"
+    ],
+    "sensation_type": "mood_sleep",
+    "target_expressions": [
+      "persistent_low_mood"
+    ]
+  },
+  "mouth_ulcer_daily": {
+    "body_region": "mouth_dental",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to mouth ulcer daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "mouth ulcer"
+    ],
+    "patterns": [
+      "mouth ulcer daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "rash",
+      "nonhealing ulcer"
+    ],
+    "risk_tags": [
+      "mouth_dental_candidate"
+    ],
+    "sensation_type": "oral_ulcer",
+    "target_expressions": [
+      "minor_aphthous_ulcers_heal",
+      "large_or_persistent_mouth_ulcer"
+    ]
+  },
+  "muscle_cramps_nutrition": {
+    "body_region": "limb_musculoskeletal",
+    "confidence": 0.72,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to muscle cramps nutrition?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "muscle cramps",
+      "numbness"
+    ],
+    "patterns": [
+      "calcium deficiency",
+      "muscle cramps"
+    ],
+    "related_symptoms": [
+      "weakness",
+      "numbness",
+      "diet change",
+      "medication"
+    ],
+    "risk_tags": [
+      "metabolic_candidate"
+    ],
+    "sensation_type": "neurologic_function",
+    "target_expressions": [
+      "leg_cramp"
+    ]
+  },
+  "nasal_congestion_runny": {
+    "body_region": "throat_respiratory",
+    "confidence": 0.72,
+    "follow_up_hints": [
+      "How long has this lasted, and is there fever, chest pain, shortness of breath, or worsening symptoms?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "runny nose",
+      "nasal congestion"
+    ],
+    "patterns": [
+      "nasal congestion and runny nose",
+      "nasal congestion",
+      "stuffy nose",
+      "runny nose"
+    ],
+    "related_symptoms": [
+      "fever",
+      "cough",
+      "sore throat",
+      "shortness of breath"
+    ],
+    "risk_tags": [
+      "respiratory_candidate",
+      "common_symptom"
+    ],
+    "sensation_type": "breathing_airway",
+    "target_expressions": [
+      "runny_nose"
+    ]
+  },
+  "nausea_vomiting_plain": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.75,
+    "follow_up_hints": [
+      "How many times have you vomited?",
+      "Any severe abdominal pain, bloody stool, black stool, dehydration, or high fever?",
+      "Can you describe the onset, severity, and any red flags related to nausea vomiting plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "nausea"
+    ],
+    "patterns": [
+      "persistent vomiting",
+      "vomiting",
+      "feel like vomiting",
+      "feel nauseated",
+      "very nauseated",
+      "want to vomit",
+      "nauseated",
+      "nauseous",
+      "nausea"
+    ],
+    "related_symptoms": [
+      "abdominal pain",
+      "vomiting",
+      "diarrhea",
+      "fever"
+    ],
+    "risk_tags": [
+      "gastrointestinal_candidate"
+    ],
+    "sensation_type": "gastrointestinal_reaction",
+    "target_expressions": [
+      "nausea"
+    ]
+  },
+  "no_flatus_stool_daily": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to no flatus stool daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "no flatus no stool"
+    ],
+    "patterns": [
+      "no flatus stool daily"
+    ],
+    "related_symptoms": [
+      "abdominal distension",
+      "vomiting",
+      "abdominal pain"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "bowel_obstruction_signal",
+    "target_expressions": [
+      "no_flatus_no_stool"
+    ]
+  },
+  "nosebleed_plain": {
+    "body_region": "throat_respiratory",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to nosebleed plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "bleeding"
+    ],
+    "patterns": [
+      "nosebleed",
+      "nose bleeding",
+      "bleeding from nose"
+    ],
+    "related_symptoms": [
+      "uncontrolled bleeding",
+      "dizziness",
+      "blood thinners",
+      "hypertension"
+    ],
+    "risk_tags": [
+      "bleeding_candidate",
+      "urgent_candidate"
+    ],
+    "sensation_type": "bleeding_discharge",
+    "target_expressions": [
+      "recurrent_or_heavy_nosebleed"
+    ]
+  },
+  "one_side_weak_speech_daily": {
+    "body_region": "head_neuro",
+    "confidence": 0.92,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to one side weak speech daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "stroke-like focal deficit"
+    ],
+    "patterns": [
+      "one side weak speech daily"
+    ],
+    "related_symptoms": [
+      "headache",
+      "dizziness",
+      "vision loss"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "focal_neurologic_deficit",
+    "target_expressions": [
+      "unilateral_weakness",
+      "speech_difficulty",
+      "balance_loss"
+    ]
+  },
+  "palpitations_plain": {
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to palpitations plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "palpitations",
+      "rapid heart rate"
+    ],
+    "patterns": [
+      "heart racing",
+      "palpitations"
+    ],
+    "related_symptoms": [
+      "chest pain",
+      "shortness of breath",
+      "dizziness",
+      "faint"
+    ],
+    "risk_tags": [
+      "cardiac_candidate"
+    ],
+    "sensation_type": "general_state",
+    "target_expressions": [
+      "palpitations_tachycardia"
+    ]
+  },
+  "panic_anxiety_daily": {
+    "body_region": "mental_behavioral",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to panic anxiety daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "panic or anxiety symptoms"
+    ],
+    "patterns": [
+      "panic anxiety daily"
+    ],
+    "related_symptoms": [
+      "palpitations",
+      "breathlessness",
+      "insomnia"
+    ],
+    "risk_tags": [
+      "mental_health"
+    ],
+    "sensation_type": "anxiety_panic",
+    "target_expressions": [
+      "sudden_panic_fear",
+      "panic_autonomic_symptoms",
+      "generalized_anxiety_worry_six_months",
+      "stress_anxiety"
+    ]
+  },
+  "pregnancy_bleeding_pain_daily": {
+    "body_region": "urinary_reproductive",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to pregnancy bleeding pain daily?"
+    ],
+    "input_scope": "patient_reported_context",
+    "maps_to": [
+      "pregnancy bleeding pain"
+    ],
+    "patterns": [
+      "pregnancy bleeding pain daily"
+    ],
+    "related_symptoms": [
+      "dizziness",
+      "shoulder pain",
+      "severe abdominal pain"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "pregnancy_bleeding_pain",
+    "target_expressions": [
+      "early_pregnancy_cramping_bleeding",
+      "pregnancy_or_missed_period",
+      "early_pregnancy_bleeding_pain"
+    ]
+  },
+  "seizure_daily": {
+    "body_region": "head_neuro",
+    "confidence": 0.92,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to seizure daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "seizure"
+    ],
+    "patterns": [
+      "seizure daily"
+    ],
+    "related_symptoms": [
+      "confusion",
+      "fever",
+      "headache"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "seizure_like",
+    "target_expressions": [
+      "seizure"
+    ]
+  },
+  "self_harm_daily": {
+    "body_region": "mental_behavioral",
+    "confidence": 0.92,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to self harm daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "self harm ideation"
+    ],
+    "patterns": [
+      "self harm daily"
+    ],
+    "related_symptoms": [
+      "depression",
+      "insomnia",
+      "anxiety"
+    ],
+    "risk_tags": [
+      "emergency_red_flag",
+      "mental_health_red_flag"
+    ],
+    "sensation_type": "self_harm_ideation",
+    "target_expressions": [
+      "self_harm_ideation"
+    ]
+  },
+  "sharp_cut_bleeding": {
+    "body_region": "skin_soft_tissue",
+    "confidence": 0.82,
+    "follow_up_hints": [
+      "Does bleeding still not stop after direct pressure, or will not stop when pressure is released, and is the wound deep or numb?"
+    ],
+    "input_scope": "patient_reported_context",
+    "maps_to": [
+      "bleeding",
+      "cut wound"
+    ],
+    "patterns": [
+      "bleeding will not stop",
+      "bleeding that will not stop",
+      "knife cut with bleeding",
+      "cut wound",
+      "deep cut"
+    ],
+    "related_symptoms": [
+      "uncontrolled bleeding",
+      "numbness",
+      "limited movement",
+      "deep wound"
+    ],
+    "risk_tags": [
+      "urgent_candidate",
+      "bleeding_candidate"
+    ],
+    "sensation_type": "bleeding_discharge",
+    "target_expressions": [
+      "bleeding_wound"
+    ],
+    "display_phrase": "bleeding will not stop"
+  },
+  "skin_hive_swelling_daily": {
+    "body_region": "skin_mucosa",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to skin hive swelling daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "itchy swelling skin"
+    ],
+    "patterns": [
+      "skin hive swelling daily"
+    ],
+    "related_symptoms": [
+      "throat swelling",
+      "breathlessness",
+      "fever"
+    ],
+    "risk_tags": [
+      "skin_candidate"
+    ],
+    "sensation_type": "itch_swelling",
+    "target_expressions": [
+      "itchy_swelling_skin"
+    ]
+  },
+  "skin_rash_itch": {
+    "body_region": "skin_soft_tissue",
+    "confidence": 0.72,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to skin rash itch?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "rash",
+      "itching"
+    ],
+    "patterns": [
+      "rash",
+      "itchy skin"
+    ],
+    "related_symptoms": [
+      "fever",
+      "swelling of lips",
+      "throat closing",
+      "shortness of breath"
+    ],
+    "risk_tags": [
+      "allergy_candidate",
+      "skin_candidate"
+    ],
+    "sensation_type": "itching_rash",
+    "target_expressions": [
+      "itchy_swelling_skin"
+    ]
+  },
+  "sleep_apnea_daily": {
+    "body_region": "mental_behavioral",
+    "confidence": 0.72,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to sleep apnea daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "sleep apnea symptoms"
+    ],
+    "patterns": [
+      "sleep apnea daily"
+    ],
+    "related_symptoms": [
+      "snoring",
+      "breathing pause"
+    ],
+    "risk_tags": [
+      "sleep_candidate"
+    ],
+    "sensation_type": "sleep_breathing",
+    "target_expressions": [
+      "daytime_sleepiness"
+    ]
+  },
+  "stomach_burning": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.74,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to stomach burning?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "heartburn",
+      "indigestion",
+      "abdominal discomfort"
+    ],
+    "patterns": [
+      "burning stomach",
+      "stomach burning",
+      "heartburn",
+      "acid reflux"
+    ],
+    "related_symptoms": [
+      "chest pain",
+      "vomiting",
+      "black tarry stool",
+      "abdominal pain"
+    ],
+    "risk_tags": [
+      "gastrointestinal_candidate"
+    ],
+    "sensation_type": "gastrointestinal_reaction",
+    "target_expressions": [
+      "heartburn_reflux"
+    ]
+  },
+  "tearing_chest_back_daily": {
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.9,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to tearing chest back daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "tearing chest back pain"
+    ],
+    "patterns": [
+      "tearing chest back daily"
+    ],
+    "related_symptoms": [
+      "fainting",
+      "weakness",
+      "breathlessness"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "severe_pain",
+    "target_expressions": [
+      "tearing_chest_back_pain"
+    ]
+  },
+  "testicular_pain_daily": {
+    "body_region": "urinary_reproductive",
+    "confidence": 0.84,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to testicular pain daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "testicular pain"
+    ],
+    "patterns": [
+      "testicular pain daily"
+    ],
+    "related_symptoms": [
+      "nausea",
+      "fever",
+      "urinary pain"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "testicular_pain",
+    "target_expressions": [
+      "acute_scrotal_or_testicular_pain",
+      "scrotal_swelling_tenderness",
+      "gradual_testicular_pain"
+    ]
+  },
+  "throat_blocked_or_sore": {
+    "body_region": "throat_respiratory",
+    "confidence": 0.72,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to throat blocked or sore?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "sore throat"
+    ],
+    "patterns": [
+      "scratchy throat",
+      "throat hurts"
+    ],
+    "related_symptoms": [
+      "fever",
+      "cough",
+      "runny nose",
+      "shortness of breath"
+    ],
+    "risk_tags": [
+      "respiratory_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "sore_throat"
+    ]
+  },
+  "throat_swallow_redflag_daily": {
+    "body_region": "throat_respiratory",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to throat swallow redflag daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "throat abscess or airway issue"
+    ],
+    "patterns": [
+      "throat swallow redflag daily"
+    ],
+    "related_symptoms": [
+      "fever",
+      "stridor",
+      "trismus"
+    ],
+    "risk_tags": [
+      "urgent_red_flag"
+    ],
+    "sensation_type": "throat_red_flag",
+    "target_expressions": [
+      "drooling_difficulty_swallowing",
+      "drooling_fever_throat_abscess",
+      "stridor_sore_throat_fever"
+    ]
+  },
+  "toothache_daily": {
+    "body_region": "mouth_dental",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to toothache daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "toothache"
+    ],
+    "patterns": [
+      "toothache daily"
+    ],
+    "related_symptoms": [
+      "gum swelling",
+      "fever",
+      "facial swelling"
+    ],
+    "risk_tags": [
+      "dental_candidate"
+    ],
+    "sensation_type": "tooth_pain",
+    "target_expressions": [
+      "tooth_pain_triggered_by_temperature",
+      "localized_tooth_tenderness"
+    ]
+  },
+  "unilateral_weakness": {
+    "body_region": "head_neuro",
+    "confidence": 0.9,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to unilateral weakness?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "weakness on one side"
+    ],
+    "patterns": [
+      "one-sided weakness",
+      "weakness on one side",
+      "one side weak",
+      "unilateral weakness"
+    ],
+    "related_symptoms": [
+      "slurred speech",
+      "face droop",
+      "dizziness",
+      "blurred vision",
+      "stroke"
+    ],
+    "risk_tags": [
+      "stroke_red_flag_candidate",
+      "emergency_candidate"
+    ],
+    "sensation_type": "neurologic_function",
+    "target_expressions": [
+      "unilateral_weakness",
+      "speech_difficulty"
+    ]
+  },
+  "urination_burning": {
+    "body_region": "urinary_reproductive",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Any fever, flank pain, blood in urine, pregnancy, or severe back pain?",
+      "Can you describe the onset, severity, and any red flags related to urination burning?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "dysuria",
+      "urinary tract infection"
+    ],
+    "patterns": [
+      "painful urination",
+      "burning urination",
+      "burns when peeing",
+      "pain when peeing",
+      "dysuria"
+    ],
+    "related_symptoms": [
+      "fever",
+      "flank pain",
+      "blood in urine",
+      "pregnancy"
+    ],
+    "risk_tags": [
+      "urinary_candidate",
+      "infection_candidate"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "urinary_pain"
+    ]
+  },
+  "urine_frequency_daily": {
+    "body_region": "urinary_reproductive",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to urine frequency daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "urinary frequency urgency"
+    ],
+    "patterns": [
+      "urine frequency daily"
+    ],
+    "related_symptoms": [
+      "urinary pain",
+      "fever",
+      "back pain"
+    ],
+    "risk_tags": [
+      "urinary_candidate"
+    ],
+    "sensation_type": "urination_frequency",
+    "target_expressions": [
+      "urinary_frequency_urgency"
+    ]
+  },
+  "vomiting_blood_daily": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.9,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to vomiting blood daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "vomiting blood"
+    ],
+    "patterns": [
+      "vomiting blood daily"
+    ],
+    "related_symptoms": [
+      "black stool",
+      "dizziness",
+      "abdominal pain"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "upper_gi_bleeding",
+    "target_expressions": [
+      "vomiting_blood"
+    ]
+  },
+  "vomiting_plain": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.78,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to vomiting plain?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "vomiting"
+    ],
+    "patterns": [
+      "vomiting",
+      "vomit",
+      "throwing up",
+      "persistent vomiting",
+      "vomit after drinking",
+      "vomiting after water"
+    ],
+    "related_symptoms": [
+      "abdominal pain",
+      "dehydrated",
+      "vomiting blood",
+      "diarrhea"
+    ],
+    "risk_tags": [
+      "dehydration_candidate",
+      "urgent_candidate"
+    ],
+    "sensation_type": "gastrointestinal_reaction",
+    "target_expressions": [
+      "vomiting"
+    ],
+    "display_phrase": "persistent vomiting"
+  },
+  "watery_diarrhea_daily": {
+    "body_region": "abdomen_gastrointestinal",
+    "confidence": 0.86,
+    "follow_up_hints": [
+      "How many watery stools have you had, and is urine output reduced?",
+      "Can you describe the onset, severity, and any red flags related to watery diarrhea daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "watery diarrhea"
+    ],
+    "patterns": [
+      "watery diarrhea",
+      "watery stools",
+      "water-like diarrhea",
+      "loose watery stools",
+      "watery diarrhea daily"
+    ],
+    "related_symptoms": [
+      "vomiting",
+      "dehydration",
+      "fever",
+      "blood in stool"
+    ],
+    "risk_tags": [
+      "dehydration_watch"
+    ],
+    "sensation_type": "stool_change",
+    "target_expressions": [
+      "diarrhea",
+      "dehydration"
+    ]
+  },
+  "wheezing_breathless_daily": {
+    "body_region": "chest_cardiorespiratory",
+    "confidence": 0.9,
+    "follow_up_hints": [
+      "Can you describe the onset, severity, and any red flags related to wheezing breathless daily?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "breathlessness"
+    ],
+    "patterns": [
+      "wheezing breathless daily"
+    ],
+    "related_symptoms": [
+      "chest pain",
+      "wheezing",
+      "blue lips"
+    ],
+    "risk_tags": [
+      "emergency_red_flag"
+    ],
+    "sensation_type": "breathing_difficulty",
+    "target_expressions": [
+      "breathlessness"
+    ]
+  },
+  "sore_throat_plain": {
+    "body_region": "throat_respiratory",
+    "confidence": 0.76,
+    "follow_up_hints": [
+      "How long has the sore throat lasted, and is there high fever, trouble swallowing, drooling, rash, or shortness of breath?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "sore throat"
+    ],
+    "patterns": [
+      "sore throat",
+      "throat pain",
+      "scratchy throat"
+    ],
+    "related_symptoms": [
+      "fever",
+      "cough",
+      "runny nose",
+      "shortness of breath"
+    ],
+    "risk_tags": [
+      "respiratory_candidate",
+      "common_symptom"
+    ],
+    "sensation_type": "pain_pressure",
+    "target_expressions": [
+      "sore_throat"
+    ]
+  },
+  "itchy_skin_plain": {
+    "body_region": "skin_mucosa",
+    "confidence": 0.74,
+    "display_phrase": "itchy skin",
+    "follow_up_hints": [
+      "Any fever, spreading redness and swelling, lips or tongue swelling, or difficulty breathing?"
+    ],
+    "input_scope": "patient_observable",
+    "maps_to": [
+      "rash",
+      "itching"
+    ],
+    "patterns": [
+      "itchy swollen skin",
+      "itchy skin",
+      "skin itching"
+    ],
+    "related_symptoms": [
+      "fever",
+      "spreading redness",
+      "swelling of lips",
+      "shortness of breath"
+    ],
+    "risk_tags": [
+      "skin_candidate",
+      "allergy_candidate"
+    ],
+    "sensation_type": "itching_rash",
+    "target_expressions": [
+      "itchy_swelling_skin"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "xiangzheng968/healthcare-triage-demo",
+  "title": "Healthcare Triage Demo",
+  "code_file": "healthcare_triage_demo.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "healthcare-ai-agent-hackathon-build-real-world-agents"
+  ],
+  "kernel_sources": []
+}
